@@ -36,20 +36,22 @@ This is a **Python/Flask-based CPU stress testing system** designed to simulate 
 - **load_balancing.py:** Manages seed value to simulate variable workload parameters.
 - **stress_cpu.py:** CPU-intensive tasks using multiple processes.
 
-## Installation & Deployment
-```py
-# Recommended: use a virtual environment
-python3 -m venv .venv
-source .venv/bin/activate
+## Installation
+1. **Clone** the repository from https://github.com/NICKLIN13/Dynamic-AWS-Infrastructure.git
+2. **Navigate** into the project directory and **Run** the following commands: 
+    ```py
+    # Recommended: use a virtual environment
+    python3 -m venv .venv
+    source .venv/bin/activate
 
-# Install dependencies
-pip install -r requirements.txt
+    # Install dependencies
+    pip install -r requirements.txt
 
-# Run the API
-python serve.py
-# or
-python load_balancing.py
-```
+    # Run the API
+    python serve.py
+    # or
+    python load_balancing.py
+    ```
 
 ## API Usage
 1. **Get IP Address**
